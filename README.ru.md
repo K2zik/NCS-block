@@ -23,6 +23,7 @@
 ```
 .\gradlew.bat build -Pmc=1.21.11
 .\gradlew.bat build -Pmc=26.2
+.\gradlew.bat build -Pmc=26.3
 ```
 
 JAR: `build/libs/`. Noob's Container Searcher скачивается с Modrinth автоматически (только для компиляции),

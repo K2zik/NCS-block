@@ -23,6 +23,7 @@ Put the jar for your Minecraft version into `mods` next to NCS. The game will no
 ```
 .\gradlew.bat build -Pmc=1.21.11
 .\gradlew.bat build -Pmc=26.2
+.\gradlew.bat build -Pmc=26.3
 ```
 
 Jars end up in `build/libs/`. Noob's Container Searcher is downloaded from Modrinth automatically (compile only);

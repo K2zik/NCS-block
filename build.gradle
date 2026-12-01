@@ -1,5 +1,5 @@
 buildscript {
-	def selectedMc = project.hasProperty("mc") ? project.property("mc").toString() : "26.2"
+	def selectedMc = project.hasProperty("mc") ? project.property("mc").toString() : "26.3"
 	def selectedProps = new Properties()
 	def mcPropsFile = new File(rootDir, "gradle/mc-${selectedMc}.properties")
 	if (!mcPropsFile.exists()) {
